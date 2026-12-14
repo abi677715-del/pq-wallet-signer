@@ -1,0 +1,5 @@
+node_modules/
+# wallets hold secret keys: never commit them
+wallet*.json
+*.wallet.json
+signed*.json

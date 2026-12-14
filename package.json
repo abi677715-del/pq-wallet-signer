@@ -1,0 +1,23 @@
+{
+  "name": "pq-wallet-signer",
+  "version": "0.1.0",
+  "description": "Sign blockchain transactions with post-quantum signatures (ML-DSA, SLH-DSA) and a hybrid ECDSA + ML-DSA mode, compared with today's ECDSA.",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=22.18" },
+  "bin": { "pqsign": "src/cli.ts" },
+  "scripts": {
+    "test": "node --test test/*.test.ts",
+    "typecheck": "tsc --noEmit",
+    "compare": "node src/cli.ts compare"
+  },
+  "dependencies": {
+    "@noble/curves": "2.4.0",
+    "@noble/hashes": "2.4.0",
+    "@noble/post-quantum": "0.7.1"
+  },
+  "devDependencies": {
+    "@types/node": "22.19.1",
+    "typescript": "5.9.3"
+  }
+}
